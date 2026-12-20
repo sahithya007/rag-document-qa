@@ -1,0 +1,19 @@
+# rag-document-qa runs with the Python 3 standard library ONLY.
+# There is nothing to install for the core demo:
+#
+#     python app.py sample_data/novapay_handbook.txt "your question"
+#
+# Optional production dependencies — the roadmap in README.md swaps the
+# dependency-free components for these, one at a time:
+#
+#   langchain        # document loaders, text splitters, chains
+#   langchain-anthropic
+#   faiss-cpu        # real vector index (replaces rag_qa/vector_store.py)
+#   sentence-transformers  # neural embeddings (replaces rag_qa/embeddings.py)
+#   anthropic        # Claude answer generation (ANTHROPIC_API_KEY)
+#   fastapi          # HTTP API around rag_qa (see roadmap)
+#   uvicorn          # ASGI server for the FastAPI app
+#   pypdf            # PDF ingestion
+#
+# To try the production stack:
+#   pip install langchain langchain-anthropic faiss-cpu sentence-transformers anthropic fastapi uvicorn pypdf

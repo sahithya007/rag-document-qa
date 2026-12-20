@@ -1,0 +1,54 @@
+NovaPay Employee Handbook (Fictional Sample Document)
+
+Welcome to NovaPay
+NovaPay is a fictional payments company used as sample data for this project.
+This handbook is an invented document written for demonstration purposes only.
+Every policy below is fictional and exists so the question-answering system has
+something real to retrieve.
+
+Working Hours and Leave
+NovaPay follows a hybrid work model. Employees work from the office on Tuesday,
+Wednesday and Thursday, and may work from home on Monday and Friday. Core
+collaboration hours are 10:00 to 16:00 IST, when everyone is expected to be
+reachable. Each employee receives 24 days of paid annual leave per year, plus 12
+days of sick leave. Annual leave must be requested at least five working days in
+advance through the HR portal. Unused annual leave can be carried forward up to a
+maximum of 10 days into the next calendar year.
+
+Onboarding and Probation
+New joiners complete a two-week onboarding programme with a dedicated buddy from
+their team. The probation period is three months for all roles. During probation,
+employees are reviewed at the end of the first and third month by their reporting
+manager. Confirmation after probation is communicated in writing by the HR team.
+
+Payroll and Benefits
+Salaries are paid on the last working day of every month. NovaPay provides group
+health insurance that covers the employee, their spouse and up to two children.
+The company contributes 12 percent of the basic salary to the provident fund.
+Employees also receive a monthly internet allowance of 1200 rupees for remote
+work days. Performance bonuses are paid once a year in April, based on the annual
+appraisal cycle that closes in March.
+
+IT and Security Policy
+All laptops issued by NovaPay have full-disk encryption enabled. Employees must
+use the company VPN whenever they access internal systems from outside the
+office. Passwords must be at least 14 characters long and multi-factor
+authentication is mandatory for all company accounts. Suspected phishing emails
+should be forwarded to the security team within one hour of receipt. Personal
+USB drives are not permitted on company laptops.
+
+Travel Policy
+Work travel must be approved by the reporting manager before booking. Domestic
+flights shorter than four hours are booked in economy class. The daily meal
+allowance for domestic travel is 1500 rupees per day. Hotel stays are reimbursed
+up to 4500 rupees per night in metro cities and 3000 rupees per night elsewhere.
+Travel expense claims must be submitted within 15 days of returning from the
+trip, with itemised bills attached in the expense portal.
+
+Code of Conduct
+NovaPay expects employees to treat colleagues, customers and partners with
+respect at all times. Harassment or discrimination of any kind is grounds for
+disciplinary action, up to and including termination. Employees must declare any
+conflict of interest to the compliance team as soon as they become aware of it.
+Gifts from vendors valued above 2000 rupees must be declared and surrendered to
+the office administration team.
